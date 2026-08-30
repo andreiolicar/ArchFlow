@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "259303126185",
+    "project_id": "archflow-7943f",
+    "storage_bucket": "archflow-7943f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259303126185:android:7b9e10216b0bf1b8d5a5b8",
+        "android_client_info": {
+          "package_name": "com.example.archflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZagDDznHQn-9NVOjYwstoV0wkJTWBobo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
